@@ -88,7 +88,7 @@ jobs:
         run: npm install
 
       - name: Build Windows Portable & Setup EXE
-        run: npx electron-builder --win portable nsis --x64
+        run: npx electron-builder --win portable nsis --x64 --publish never
 
       - name: Upload Windows EXE artifacts
         uses: actions/upload-artifact@v4
